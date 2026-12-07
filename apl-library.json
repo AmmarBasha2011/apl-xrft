@@ -2,7 +2,7 @@
   "name": "xrft",
   "package": "xrft",
   "version": "1.0.0",
-  "title": "مكتبة xrft — مكتبة xrft للغة APL للغة APL",
+  "title": "مكتبة xrft للغة APL",
   "description": "مكتبة xrft للغة APL. كلمات عربية للغة APL تلف حزمة xrft.",
   "entry": "xrft_funcs.py",
   "license": "PSF-2.0",

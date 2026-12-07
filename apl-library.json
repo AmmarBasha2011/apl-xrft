@@ -1,0 +1,20 @@
+{
+  "name": "xrft",
+  "package": "xrft",
+  "version": "1.0.0",
+  "title": "مكتبة xrft — مكتبة xrft للغة APL للغة APL",
+  "description": "مكتبة xrft للغة APL. كلمات عربية للغة APL تلف حزمة xrft.",
+  "entry": "xrft_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "xrft"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "xrft"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-xrft"
+}
